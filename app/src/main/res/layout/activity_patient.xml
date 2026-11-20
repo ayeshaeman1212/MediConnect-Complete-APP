@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F7F9">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patient Panel"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book your appointment"
+            android:textColor="#6B7280"
+            android:layout_marginTop="4dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="18dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Book Appointment"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2B9CD8" />
+
+            <!-- 1. Java wali ID -->
+            <EditText
+                android:id="@+id/etPatientName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Patient Name"
+                android:padding="14dp"
+                android:layout_marginTop="14dp" />
+
+            <!-- 2. Java wali ID -->
+            <EditText
+                android:id="@+id/etDoctorName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Doctor Name"
+                android:padding="14dp"
+                android:layout_marginTop="14dp" />
+
+            <!-- 3. Java wali ID -->
+            <EditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input"
+                android:hint="Date - e.g. 25 Nov 2026"
+                android:padding="14dp"
+                android:layout_marginTop="14dp" />
+
+            <!-- 4. Java wali ID -->
+            <Button
+                android:id="@+id/btnBook"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="BOOK APPOINTMENT"
+                android:background="@drawable/bg_blue_button"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="18dp" />
+        </LinearLayout>
+
+        <!-- 5. Java wali ID -->
+        <Button
+            android:id="@+id/btnViewReport"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="VIEW LAB REPORT"
+            android:background="@drawable/bg_card"
+            android:textColor="#1A1A2E"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <!-- 6. Java wali ID -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BACK"
+            android:background="@drawable/bg_card"
+            android:textColor="#1A1A2E"
+            android:textStyle="bold"
+            android:layout_marginTop="14dp" />
+
+    </LinearLayout>
+</ScrollView>
