@@ -2,7 +2,8 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F6F7F9">
+    android:background="#FFFFFF">
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -12,97 +13,137 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Patient Panel"
-            android:textSize="26sp"
+            android:text="Patient Dashboard"
+            android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="#1A1A2E" />
+            android:textColor="#000000" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Book your appointment"
-            android:textColor="#6B7280"
-            android:layout_marginTop="4dp" />
+            android:text="Book Appointment &amp; View Reports"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginTop="2dp" />
 
+        <!-- Book Appointment Box -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:background="@drawable/bg_card"
-            android:padding="18dp"
-            android:layout_marginTop="20dp">
+            android:backgroundTint="#EAF7FB"
+            android:padding="16dp"
+            android:layout_marginTop="16dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Book Appointment"
                 android:textSize="16sp"
-                android:textStyle="bold"
-                android:textColor="#2B9CD8" />
+                android:textStyle="bold" />
 
-            <!-- 1. Java wali ID -->
             <EditText
-                android:id="@+id/etPatientName"
+                android:id="@+id/etPatient"
                 android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:background="@drawable/bg_input"
+                android:layout_height="50dp"
                 android:hint="Patient Name"
-                android:padding="14dp"
-                android:layout_marginTop="14dp" />
-
-            <!-- 2. Java wali ID -->
-            <EditText
-                android:id="@+id/etDoctorName"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
                 android:background="@drawable/bg_input"
-                android:hint="Doctor Name"
-                android:padding="14dp"
-                android:layout_marginTop="14dp" />
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
 
-            <!-- 3. Java wali ID -->
+            <EditText
+                android:id="@+id/etDoctor"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Doctor Name"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:layout_marginTop="10dp" />
+
             <EditText
                 android:id="@+id/etDate"
                 android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:background="@drawable/bg_input"
+                android:layout_height="50dp"
                 android:hint="Date - e.g. 25 Nov 2026"
-                android:padding="14dp"
-                android:layout_marginTop="14dp" />
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:layout_marginTop="10dp" />
 
-            <!-- 4. Java wali ID -->
             <Button
                 android:id="@+id/btnBook"
                 android:layout_width="match_parent"
                 android:layout_height="55dp"
                 android:text="BOOK APPOINTMENT"
-                android:background="@drawable/bg_blue_button"
+                android:backgroundTint="#4DB6D6"
                 android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:layout_marginTop="18dp" />
+                android:layout_marginTop="14dp" />
+
+            <TextView
+                android:id="@+id/tvBookMsg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginTop="10dp" />
+
         </LinearLayout>
 
-        <!-- 5. Java wali ID -->
-        <Button
-            android:id="@+id/btnViewReport"
+        <!-- My Report Box -->
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="VIEW LAB REPORT"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
             android:background="@drawable/bg_card"
-            android:textColor="#1A1A2E"
-            android:textStyle="bold"
-            android:layout_marginTop="16dp" />
+            android:backgroundTint="#FDECEC"
+            android:padding="16dp"
+            android:layout_marginTop="16dp">
 
-        <!-- 6. Java wali ID -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Report"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnView"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="VIEW REPORT"
+                android:backgroundTint="#2196F3"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/tvReport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
         <Button
             android:id="@+id/btnBack"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="BACK"
-            android:background="@drawable/bg_card"
-            android:textColor="#1A1A2E"
-            android:textStyle="bold"
-            android:layout_marginTop="14dp" />
+            android:layout_height="50dp"
+            android:text="BACK TO ROLE"
+            android:backgroundTint="#9E9E9E"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="LOGOUT"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
 
     </LinearLayout>
 </ScrollView>

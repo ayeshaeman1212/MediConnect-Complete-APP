@@ -2,93 +2,95 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F6F7F9">
+    android:background="#FFFFFF"
+    android:padding="20dp">
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="20dp">
+        android:orientation="vertical">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Lab Panel"
-            android:textSize="26sp"
+            android:text="Laboratory Panel"
+            android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="#1A1A2E" />
+            android:textColor="#2196F3" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Manage test reports"
-            android:textColor="#6B7280"
+            android:text="Manage Test Reports"
+            android:textColor="#666666"
             android:layout_marginTop="4dp" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="@drawable/bg_card"
-            android:padding="18dp"
-            android:layout_marginTop="20dp">
+            android:text="New Test Request"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="New Test Request"
-                android:textStyle="bold"
-                android:textColor="#2B9CD8" />
+        <TextView
+            android:id="@+id/tvRequest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Test Request Yet"
+            android:layout_marginTop="8dp" />
 
-            <!-- 1. Ye tumhari Java wali ID hai -->
-            <TextView
-                android:id="@+id/tvTestRequest"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Doctor Request:\nPatient: Ali\nTest: Blood Test"
-                android:textSize="16sp"
-                android:layout_marginTop="10dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter Test Result"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
 
-            <!-- 2. Ye bhi Java wali ID hai -->
-            <EditText
-                android:id="@+id/etResult"
-                android:layout_width="match_parent"
-                android:layout_height="50dp"
-                android:background="@drawable/bg_input"
-                android:hint="Enter test result..."
-                android:padding="14dp"
-                android:layout_marginTop="14dp" />
+        <EditText
+            android:id="@+id/etResult"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="e.g. Normal"
+            android:background="@drawable/edit_bg"
+            android:padding="12dp"
+            android:layout_marginTop="10dp" />
 
-            <!-- 3. Ye bhi Java wali ID hai -->
-            <TextView
-                android:id="@+id/tvStatus"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text=""
-                android:textColor="#2B9CD8"
-                android:textStyle="bold"
-                android:layout_marginTop="10dp" />
+        <Button
+            android:id="@+id/btnUpload"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="UPLOAD REPORT"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
 
-            <Button
-                android:id="@+id/btnUpload"
-                android:layout_width="match_parent"
-                android:layout_height="50dp"
-                android:text="UPLOAD REPORT"
-                android:background="@drawable/bg_blue_button"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                android:layout_marginTop="14dp" />
-        </LinearLayout>
+        <TextView
+            android:id="@+id/tvUploadMsg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
 
-        <!-- 4. Ye bhi Java wali ID hai -->
         <Button
             android:id="@+id/btnBack"
             android:layout_width="match_parent"
             android:layout_height="50dp"
-            android:text="BACK"
-            android:background="@drawable/bg_card"
-            android:textColor="#1A1A2E"
-            android:textStyle="bold"
-            android:layout_marginTop="16dp" />
+            android:text="BACK TO ROLE"
+            android:backgroundTint="#9E9E9E"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="LOGOUT"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
 
     </LinearLayout>
 </ScrollView>
